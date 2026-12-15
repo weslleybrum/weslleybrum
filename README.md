@@ -1,6 +1,6 @@
 ![Weslley Brum — Full Stack Dev, web e mobile](./sunset.svg)
 
-**Fala, amigão! Eu sou o Weslley.** 🌴  
+**Eu sou o Weslley.** 🌴  
 Gosto de programar o que dá pra ver em ação. Se você escaneou um QR Code na porta, acompanhou a final no telão ou baixou um certificado no celular, já conhece um pedaço do que eu faço.
 
 ### 🕹️ Selecionar missão
