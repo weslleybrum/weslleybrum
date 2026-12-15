@@ -1,29 +1,36 @@
-# Weslley Brum Rocha
+![Weslley Brum — Full Stack Dev, web e mobile](./sunset.svg)
 
-**Desenvolvedor full stack · Sistemas web e mobile · Automação de processos**
+**Fala, amigão! Eu sou o Weslley.** 🌴  
+Gosto de programar o que dá pra ver em ação. Se você escaneou um QR Code na porta, acompanhou a final no telão ou baixou um certificado no celular, já conhece um pedaço do que eu faço.
 
-Desenvolvo sistemas para quem organiza eventos, administra competições e trabalha com grandes listas de participantes. Acompanho o processo de ponta a ponta, desde a definição das regras com a equipe até a publicação e os testes em campo.
+### 🕹️ Selecionar missão
 
-## Como uso IA no desenvolvimento
+**`01`  Placar Pro · Do apito final ao telão**  
+A equipe lança o resultado no painel. Quem está na arquibancada acompanha a classificação, o pódio e o quadro de medalhas.
 
-Uso **ChatGPT, Codex e Claude** para explorar alternativas de arquitetura, implementar funcionalidades, revisar alterações e identificar cenários de teste. Organizo o trabalho em *issues* e *pull requests* no GitHub. Defino os critérios de aceite, reviso o código e valido o comportamento antes de aprovar uma mudança.
+**`02`  Competição acadêmica · Troca de lados**  
+Na primeira fase, a equipe acusa. Na seguinte, defende. O sistema organiza os casos simulados, as audiências e a publicação das notas.
 
-> **Um exemplo do meu dia a dia**  
-> Se uma pessoa se inscreve pelo site e outra é cadastrada pela organização, as duas devem seguir a mesma regra de participação? Uso a IA para levantar combinações de cadastro, categoria e permissão. Depois, testo se a mesma regra vale nos dois caminhos, inclusive quando a organização altera uma permissão após a inscrição.
+**`03`  Credenciamento · Um QR Code, uma entrada**  
+O celular vira leitor de ingressos. O primeiro scan confirma a presença, o segundo avisa que a pessoa já entrou. Depois do evento, dá pra emitir os certificados em lote.
 
-## Projetos em destaque
+### 🤖 Modo cooperativo · IA no desenvolvimento
 
-- **Placar Pro · Gestão esportiva** — Painel para registrar resultados, portal do competidor e exibição de jogos, rankings e medalhas em telões.
-- **Competição acadêmica** — Inscrição de equipes, análise documental, distribuição de casos simulados e publicação de notas por modalidade.
-- **Credenciamento e certificados** — Convites com QR Code, controle de entrada pelo celular e emissão de certificados em PDF, individualmente ou em lote.
+Uso **ChatGPT, Codex e Claude** pra discutir arquitetura, escrever código e revisar pull requests. Uma das minhas perguntas favoritas é *“qual cenário ficou de fora?”*
 
-## Tecnologias e ferramentas
+No credenciamento, por exemplo, vale testar o mesmo ingresso em dois celulares ao mesmo tempo. A IA ajuda a levantar essas situações. Eu defino a regra, confiro o resultado e decido o que vai pro merge.
 
-| Área | Tecnologias |
-| :--- | :--- |
-| Backend e APIs | PHP, Python, APIs REST |
-| Interfaces web | JavaScript, HTML, CSS, Bootstrap, PWA |
-| Aplicativos | Flutter, Dart |
-| Bancos de dados | PostgreSQL, MySQL, SQL Server, T-SQL |
-| Automação e análise de dados | n8n, VBA, pandas, openpyxl |
-| Versionamento e implantação | Git, GitHub Actions, Docker, Render |
+### 🎒 Inventário de dev
+
+```js
+const stack = {
+  backend:  ['PHP', 'Python', 'APIs REST'],
+  web:      ['JavaScript', 'HTML', 'CSS', 'Bootstrap', 'PWA'],
+  mobile:   ['Flutter', 'Dart'],
+  dados:    ['PostgreSQL', 'MySQL', 'SQL Server', 'T-SQL'],
+  automacao: ['n8n', 'VBA', 'pandas', 'openpyxl'],
+  deploy:   ['Git', 'GitHub Actions', 'Docker', 'Render']
+}
+```
+
+<p align="center"><samp>🌇 &nbsp; weslleybrum@dev ~ $ git switch proxima-missao</samp></p>
