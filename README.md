@@ -1,36 +1,57 @@
-![Weslley Brum — Full Stack Dev, web e mobile](./sunset.svg)
+<img width="100%" src="./city.svg" alt="Weslley Brum — Developer City ao pôr do sol" />
 
-**Eu sou o Weslley.** 🌴  
-Gosto de programar o que dá pra ver em ação. Se você escaneou um QR Code na porta, acompanhou a final no telão ou baixou um certificado no celular, já conhece um pedaço do que eu faço.
+**Fala, amigão! 🌴**  
+Do QR Code na entrada ao placar no telão, crio sistemas web e mobile pra quem faz o evento acontecer.
 
-### 🕹️ Selecionar missão
+### 🎮 Selecionar missão
 
-**`01`  Placar Pro · Do apito final ao telão**  
+<img width="100%" src="./missions.jpg" alt="01 Placar Pro · 02 Competição Acadêmica · 03 Credenciamento" />
+
+<details><summary>🏟️ <b>01 · Placar Pro</b> — Do apito final ao telão</summary>
+
 A equipe lança o resultado no painel. Quem está na arquibancada acompanha a classificação, o pódio e o quadro de medalhas.
 
-**`02`  Competição acadêmica · Troca de lados**  
+</details>
+<details><summary>⚖️ <b>02 · Competição Acadêmica</b> — Troca de lados</summary>
+
 Na primeira fase, a equipe acusa. Na seguinte, defende. O sistema organiza os casos simulados, as audiências e a publicação das notas.
 
-**`03`  Credenciamento · Um QR Code, uma entrada**  
-O celular vira leitor de ingressos. O primeiro scan confirma a presença, o segundo avisa que a pessoa já entrou. Depois do evento, dá pra emitir os certificados em lote.
+</details>
+<details><summary>📱 <b>03 · Credenciamento</b> — Um QR Code, uma entrada</summary>
 
-### 🤖 Modo cooperativo · IA no desenvolvimento
+O celular vira leitor de ingressos. A primeira leitura confirma a presença e a segunda avisa que a pessoa já entrou. Depois do evento, dá pra emitir certificados em lote.
 
-Uso **ChatGPT, Codex e Claude** pra discutir arquitetura, escrever código e revisar pull requests. Uma das minhas perguntas favoritas é *“qual cenário ficou de fora?”*
+</details>
 
-No credenciamento, por exemplo, vale testar o mesmo ingresso em dois celulares ao mesmo tempo. A IA ajuda a levantar essas situações. Eu defino a regra, confiro o resultado e decido o que vai pro merge.
+### 🤖 Modo cooperativo
+
+<img width="100%" src="./team.svg" alt="ChatGPT, Claude e Codex em modo cooperativo, com três segmentos acesos e o quarto pulsando" />
+
+Uso **ChatGPT, Claude e Codex** pra discutir arquitetura, escrever código e revisar pull requests. Minha pergunta favorita é *“qual cenário ficou de fora?”*
+
+<details><summary>Ver um teste de campo</summary>
+
+E se dois celulares lerem o mesmo ingresso ao mesmo tempo? A IA me ajuda a pensar nos cenários. Eu defino a regra, testo se o sistema confirma uma única entrada e decido o que vai pro merge.
+
+</details>
 
 ### 🎒 Inventário de dev
 
+<img width="100%" src="./inventory.png" alt="PHP, Python, Flutter, JavaScript, PostgreSQL e Docker" />
+
+<details><summary>Abrir inventário completo</summary>
+
 ```js
 const stack = {
-  backend:  ['PHP', 'Python', 'APIs REST'],
-  web:      ['JavaScript', 'HTML', 'CSS', 'Bootstrap', 'PWA'],
-  mobile:   ['Flutter', 'Dart'],
-  dados:    ['PostgreSQL', 'MySQL', 'SQL Server', 'T-SQL'],
+  backend: ['PHP', 'Python', 'APIs REST'],
+  web: ['JavaScript', 'HTML', 'CSS', 'Bootstrap', 'PWA'],
+  mobile: ['Flutter', 'Dart'],
+  dados: ['PostgreSQL', 'MySQL', 'SQL Server', 'T-SQL'],
   automacao: ['n8n', 'VBA', 'pandas', 'openpyxl'],
-  deploy:   ['Git', 'GitHub Actions', 'Docker', 'Render']
+  deploy: ['Git', 'GitHub Actions', 'Docker', 'Render']
 }
 ```
 
-<p align="center"><samp>🌇 &nbsp; weslleybrum@dev ~ $ git switch proxima-missao</samp></p>
+</details>
+
+<p align="center"><img src="./wb.png" width="54" alt="WB" /><br/><samp>weslleybrum@dev ~ $ git switch proxima-missao</samp></p>
