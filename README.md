@@ -1,6 +1,6 @@
 <img width="100%" src="./city.svg" alt="Weslley Brum — Developer City ao pôr do sol" />
 
-**Fala, amigão! 🌴**  
+**Olá! 🌴**  
 Do QR Code na entrada ao placar no telão, crio sistemas web e mobile pra quem faz o evento acontecer.
 
 ### 🎮 Selecionar missão
