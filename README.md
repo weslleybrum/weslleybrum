@@ -35,23 +35,25 @@ E se dois celulares lerem o mesmo ingresso ao mesmo tempo? A IA me ajuda a pensa
 
 </details>
 
-### 🎒 Inventário de dev
+<img width="100%" src="./inventario.svg" alt="Inventário de dev — PHP, Python, Flutter, JavaScript, PostgreSQL e Docker. Equipamento lendário de IA — ChatGPT, Claude e Codex." />
 
-<img width="100%" src="./inventory.png" alt="PHP, Python, Flutter, JavaScript, PostgreSQL e Docker" />
+<details open>
+<summary><strong>Mochila completa</strong></summary>
 
-<details><summary>Abrir inventário completo</summary>
-
-```js
-const stack = {
-  backend: ['PHP', 'Python', 'APIs REST'],
-  web: ['JavaScript', 'HTML', 'CSS', 'Bootstrap', 'PWA'],
-  mobile: ['Flutter', 'Dart'],
-  dados: ['PostgreSQL', 'MySQL', 'SQL Server', 'T-SQL'],
-  automacao: ['n8n', 'VBA', 'pandas', 'openpyxl'],
-  deploy: ['Git', 'GitHub Actions', 'Docker', 'Render']
-}
-```
-
+<table width="100%">
+<tr>
+<td width="520" valign="top"><details><summary>🟣 <strong>Backend</strong></summary><p>PHP · Python · APIs REST</p><small>Sistemas web e integrações.</small></details></td>
+<td width="520" valign="top"><details><summary>🖥️ <strong>Frontend</strong></summary><p>HTML · CSS · JavaScript · Bootstrap · PWA</p><small>Painéis, portais e placares ao vivo.</small></details></td>
+</tr>
+<tr>
+<td width="520" valign="top"><details><summary>📱 <strong>Mobile</strong></summary><p>Flutter · Dart · FlutterFlow</p><small>Aplicativos e credenciamento por QR Code.</small></details></td>
+<td width="520" valign="top"><details><summary>🗄️ <strong>Banco de dados</strong></summary><p>PostgreSQL · MySQL · SQL Server · T-SQL</p><small>Consultas, relatórios e transações.</small></details></td>
+</tr>
+<tr>
+<td width="520" valign="top"><details><summary>⚙️ <strong>Automação</strong></summary><p>n8n · VBA · pandas · openpyxl</p><small>Validação de planilhas e emissão em lote.</small></details></td>
+<td width="520" valign="top"><details><summary>🚀 <strong>DevOps</strong></summary><p>Git · GitHub Actions · Docker · Render</p><small>Versionamento, testes e implantação.</small></details></td>
+</tr>
+</table>
 </details>
 
 <p align="center"><img src="./wb.png" width="54" alt="WB" /><br/><samp>weslleybrum@dev ~ $ git switch proxima-missao</samp></p>
