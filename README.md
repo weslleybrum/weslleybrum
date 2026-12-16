@@ -56,6 +56,10 @@ E se dois celulares lerem o mesmo ingresso ao mesmo tempo? A IA me ajuda a pensa
 </table>
 </details>
 
+<a href="https://weslleybrum-code-rush.levelcairn4.chatgpt.site"><img width="100%" src="./code-rush.svg" alt="Jogar Code Rush · 3 fases, 54 moedas e 9 conquistas" /></a>
+
+<p align="center"><a href="https://weslleybrum-code-rush.levelcairn4.chatgpt.site"><strong>🎮 Jogar Code Rush no navegador</strong></a> · PC e celular · Sem login</p>
+
 <p align="center"><img src="./wb.png" width="54" alt="WB" /><br/><samp>weslleybrum@dev ~ $ git switch proxima-missao</samp></p>
 
 <a href="https://github.com/weslleybrum#js-contribution-activity"><img width="100%" src="./pista.svg" alt="Carro neon em Developer City · Ver atividade no GitHub" /></a>
