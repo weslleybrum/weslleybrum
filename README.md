@@ -55,3 +55,5 @@ const stack = {
 </details>
 
 <p align="center"><img src="./wb.png" width="54" alt="WB" /><br/><samp>weslleybrum@dev ~ $ git switch proxima-missao</samp></p>
+
+<a href="https://github.com/weslleybrum#js-contribution-activity"><img width="100%" src="./pista.svg" alt="Carro neon em Developer City · Ver atividade no GitHub" /></a>
