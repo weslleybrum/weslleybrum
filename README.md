@@ -56,7 +56,7 @@ E se dois celulares lerem o mesmo ingresso ao mesmo tempo? A IA me ajuda a pensa
 </table>
 </details>
 
-<a href="https://weslleybrum-code-rush.levelcairn4.chatgpt.site"><img width="100%" src="./code-rush.svg" alt="Jogar Code Rush · 3 fases, 54 moedas e 9 conquistas" /></a>
+<a href="https://weslleybrum-code-rush.levelcairn4.chatgpt.site"><img width="100%" src="./code-rush-arcade.gif" alt="Jogar Code Rush · 3 fases, 54 moedas e 9 conquistas" /></a>
 
 <p align="center"><a href="https://weslleybrum-code-rush.levelcairn4.chatgpt.site"><strong>🎮 Jogar Code Rush no navegador</strong></a> · PC e celular · Sem login</p>
 
